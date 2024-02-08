@@ -74,15 +74,5 @@ By having only one instance of the class, memory usage is optimized, especially 
 * Promotes Modularity -
 It promotes modularity by encapsulating the singleton instance, making it easy to replace or extend functionality without affecting other parts of the codebase.
 
-***
-
 ### Disadvantages of Singleton Design Pattern - 
 
-
-
-
-***
-
-***
-
-***
