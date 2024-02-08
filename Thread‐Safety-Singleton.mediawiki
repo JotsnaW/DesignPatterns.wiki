@@ -1,0 +1,28 @@
+* Thread-Safety Singleton pattern ensures that only one instance of a class is created, even in a multithreaded environment. 
+* it typically involves lazy initialization with synchronization mechanism, such as double-checked locking or th 'Lazy<t>' class in C#.
+* This ensures that the Singleton instance is created only when needed and that concurrent access from multiple threads does not result in the creation of multiple instances. 
+
+Example - Thread-Safety Singleton using double-checked locking with explicit synchronization - 
+
+  public closed class ThreadSafety
+  {
+    private static ThreadSafety instances = null;
+    protected static readonly firstObject codelock = new firstObject();
+    ThreadSafety()
+    {
+    }
+    public static ThreadSafety Instances
+    {
+        get
+        {
+    	 lock (codelock)
+            {
+        	 if (instances == null)
+                {
+                    instances = new ThreadSafety();
+                }
+        	 return instances;
+            }
+        }
+    }
+  }
