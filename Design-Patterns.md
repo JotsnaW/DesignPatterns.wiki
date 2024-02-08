@@ -54,18 +54,25 @@ There are **23** design patterns grouped into 3 main categories:
 
 ### Advantages of Singleton Design Pattern - 
 * **_Controlled access - _** 
+
 It provides global point of access to a single instance, allowing controlled access to shared resource.
-* **_Resource Sharing - _** 
+
+* Resource Sharing -
 It allows for efficient resource sharing by ensuring that only one instance of the class exists, reducing memory consumption.
-* **_Lazy Initialization -_** 
+
+* Lazy Initialization - 
 Singleton instances can be lazy initialized, means they are created only when needed, improving performance by avoiding unnecessary instantiation.
-* **_Global access -_** 
+
+* Global access - 
 It provides a single, well defined point of access throughout the application, making it easy to manage and use.
-* **_Thread Safety - _** 
+
+* Thread Safety -
 Singleton patterns can be implemented to be thread-safe., ensuring that concurrent access does not result in unexpected behavior.
-* **_Reduced Memory Usage -_** 
+
+* Reduced Memory Usage -
 By having only one instance of the class, memory usage is optimized, especially in scenarios where multiple instances are not necessary.
-* **_Promotes Modularity - _** 
+
+* Promotes Modularity -
 It promotes modularity by encapsulating the singleton instance, making it easy to replace or extend functionality without affecting other parts of the codebase.
 
 ### Disadvantages of Singleton Design Pattern - 
