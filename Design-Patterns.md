@@ -36,9 +36,30 @@ There are **23** design patterns grouped into 3 main categories:
 ***
 
 # **Creational Design Patterns**
-## 1. Abstract Factory
-* Abstract factory pattern let us produce families of multiple related objects without specifying which classes they belong. They remain totally under the hood.
+## 1. Singleton
+* Singleton is a class which only allows a single instance of itself to be created and provide a global point of access to it throughout the life of an application.
 
+![image](https://github.com/JotsnaW/DesignPatterns/assets/88473934/94381fd5-9222-4cb4-a49c-025630f51088)
+
+### Common characteristics of Singleton Design Pattern - 
+1. Sealed class 
+2. Single constructor - Private and parameterless 
+3. static variable which holds a reference to the single created instance.
+4. A static method to return an instance.
+5. Minimum have one non-static public method for a singleton operation.
+
+### When to use Singleton Method Design Pattern? 
+* when a class in a program should have only one instance available to all clients. 
+* It is useful in scenarios where you need to control access to shared resources, such as a database connection pool or a logging system, and ensure that there is only one instance of that resource throughout the application's lifetime.
+
+### Advantages of Singleton Design Pattern - 
+* Controlled access - It provides global point of access to a single instance, allowing controlled access to shared resource.
+* Resource Sharing - It allows for efficient resource sharing by ensuring that only one instance of the class exists, reducing memory consumption.
+* Lazy Initialization - Singleton instances can be lazy initialized, means they are created only when needed, improving performance by avoiding unnecessary instantiation.
+* Global access - It provides a single, well defined point of access throughout the application, making it easy to manage and use.
+* Thread Safety - Singleton patterns can be implemented to be thread-safe., ensuring that concurrent access does not result in unexpected behavior.
+* Reduced Memory Usage - By having only one instance of the class, memory usage is optimized, especially in scenarios where multiple instances are not necessary.
+* Promotes Modularity - It promotes modularity by encapsulating the singleton instance, making it easy to replace or extend functionality without affecting other parts of the codebase.
 
 
 
