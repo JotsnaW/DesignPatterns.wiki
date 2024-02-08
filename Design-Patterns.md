@@ -6,11 +6,11 @@
 
 There are **23** design patterns grouped into 3 main categories:
 ## A. Creational Design Patterns
-### 1. Abstract Factory
-### 2. Builder
+### 1. Singleton
+### 2. Prototype
 ### 3. Factory Method
-### 4. Prototype
-### 5. Singleton
+### 4. Builder
+### 5. Abstract Factory
 
 ## B. Structural Design Patterns
 6. Adapter
