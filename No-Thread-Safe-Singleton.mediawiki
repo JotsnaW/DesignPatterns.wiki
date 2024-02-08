@@ -18,4 +18,4 @@ It means that is multiple threads try to access the getInstance() method simulta
       }
   }
 
-`When two concurrent threads evaluate that the condition (if instance == null) is accurate, they both create instances of the class, violating the singleton framework pattern.`
+When two concurrent threads evaluate that the condition (if instance == null) is accurate, they both create instances of the class, violating the singleton framework pattern.`
