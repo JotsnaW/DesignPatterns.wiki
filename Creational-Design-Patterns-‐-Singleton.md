@@ -61,7 +61,7 @@ Singleton classes can be harder to mock in testing scenarios, making it difficul
 * This may prevent resource wastage. An implementation of getInstance() method is required which return the instance.
 * It can be used in a single threaded environment because multiple threads can break singleton property as they can access get instance method simultaneously and create multiple objects. 
 
-### Several ways to implement a Singleton Pattern
+## Several ways to implement a Singleton Pattern
 * No Thread Safe Singleton.
 * Thread-Safety Singleton.
 * Thread-Safety Singleton using Double-Check Locking.
