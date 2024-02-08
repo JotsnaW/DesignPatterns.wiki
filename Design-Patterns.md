@@ -53,8 +53,7 @@ There are **23** design patterns grouped into 3 main categories:
 * It is useful in scenarios where you need to control access to shared resources, such as a database connection pool or a logging system, and ensure that there is only one instance of that resource throughout the application's lifetime.
 
 ### Advantages of Singleton Design Pattern - 
-* **_Controlled access - _** 
-
+* Controlled access - 
 It provides global point of access to a single instance, allowing controlled access to shared resource.
 
 * Resource Sharing -
