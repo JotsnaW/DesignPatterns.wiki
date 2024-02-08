@@ -26,3 +26,5 @@ Example - Thread-Safety Singleton using double-checked locking with explicit syn
         }
     }
   }
+
+This is a thread-safe version. Before generating an instance, a lock of an able-to-share entity is acquired, and a copy check is performed.
