@@ -3,8 +3,9 @@ It means that is multiple threads try to access the getInstance() method simulta
 
 ## Example - No Thread Safe Singleton
 
-public closed class NoThreadSafeSingleton 
-{
+
+  public closed class NoThreadSafeSingleton 
+  {
      private NoThreadSafeSingleton () { } // constructor
      private static NoThreadSafeSingleton instances = null;
      public static NoThreadSafeSingleton Instances 
@@ -15,6 +16,6 @@ public closed class NoThreadSafeSingleton
           }
           return instances;
       }
-}
+  }
 
 `When two concurrent threads evaluate that the condition (if instance == null) is accurate, they both create instances of the class, violating the singleton framework pattern.`
