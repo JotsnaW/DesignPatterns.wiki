@@ -75,4 +75,19 @@ By having only one instance of the class, memory usage is optimized, especially 
 It promotes modularity by encapsulating the singleton instance, making it easy to replace or extend functionality without affecting other parts of the codebase.
 
 ### Disadvantages of Singleton Design Pattern - 
+* Global state - 
+Singleton introduces a global state into the application which can lead a tight coupling between components and make it harder to track dependencies and debug issues. 
+
+* Difficulty in Testing - 
+Because Singletons are globally accessible, it can be challenging to isolate them for unit testing. It leads to dependencies on external resources and making tests more complex. 
+
+* Concurrency Issues - 
+If singleton not implemented carefully, can introduce concurrency issues, especially in multithreaded environments, leading to race conditions or deadlocks.
+
+* Lifetime Management -
+Since singletons persist throughout the lifetime of the application, it can be challenging to manage their lifecycle, specially in scenarios where cleanup or disposal is necessary.
+
+* Harder to Mock - 
+Singleton classes can be harder to mock in testing scenarios, making it difficult to simulate different behaviors or states for testing purposes.
+
 
