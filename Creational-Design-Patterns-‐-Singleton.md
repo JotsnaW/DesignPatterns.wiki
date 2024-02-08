@@ -1,5 +1,4 @@
-# Singleton
-* Singleton is a class which only allows a single instance of itself to be created and provide a global point of access to it throughout the life of an application.
+## * Singleton is a class which only allows a single instance of itself to be created and provide a global point of access to it throughout the life of an application.
 
 ![image](https://github.com/JotsnaW/DesignPatterns/assets/88473934/94381fd5-9222-4cb4-a49c-025630f51088)
 
