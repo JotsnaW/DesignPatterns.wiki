@@ -90,4 +90,13 @@ Since singletons persist throughout the lifetime of the application, it can be c
 * Harder to Mock - 
 Singleton classes can be harder to mock in testing scenarios, making it difficult to simulate different behaviors or states for testing purposes.
 
+### Initialization Types of Singleton - 
+1. Early/Eager initialization - 
+* In this type, the instance of the Singleton class is created when the class is loaded, even if it is not immediately needed.
+* Its drawback is that class is always initialized whether it is being used or not.
+
+2. Lazy initialization - 
+* In this type, class in initialized only when it is required.
+* This may prevent resource wastage. An implementation of getInstance() method is required which return the instance.
+* It can be used in a single threaded environment because multiple threads can break singleton property as they can access get instance method simultaneously and create multiple objects. 
 
