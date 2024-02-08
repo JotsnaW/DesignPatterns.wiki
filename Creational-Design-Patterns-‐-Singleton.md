@@ -1,6 +1,4 @@
-## * Singleton is a class which only allows a single instance of itself to be created and provide a global point of access to it throughout the life of an application.
-
-![image](https://github.com/JotsnaW/DesignPatterns/assets/88473934/94381fd5-9222-4cb4-a49c-025630f51088)
+* Singleton is a class which only allows a single instance of itself to be created and provide a global point of access to it throughout the life of an application.
 
 ## Common characteristics of Singleton Design Pattern - 
 1. Sealed class 
@@ -12,6 +10,8 @@
 ## When to use Singleton Method Design Pattern? 
 * when a class in a program should have only one instance available to all clients. 
 * It is useful in scenarios where you need to control access to shared resources, such as a database connection pool or a logging system, and ensure that there is only one instance of that resource throughout the application's lifetime.
+
+![image](https://github.com/JotsnaW/DesignPatterns/assets/88473934/94381fd5-9222-4cb4-a49c-025630f51088)
 
 ## Advantages of Singleton Design Pattern - 
 ### * Controlled access - 
