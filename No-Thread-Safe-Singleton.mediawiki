@@ -1,7 +1,7 @@
 'No Thread Safe Singleton' pattern is a simple implementation of the Singleton pattern that does not address concurrency issues. 
 It means that is multiple threads try to access the getInstance() method simultaneously, it may result in the creation of multiple instances of the singleton class, resulting violating the singleton property.
 
-## Example - No Thread Safe Singleton
+Example - No Thread Safe Singleton
 
 
   public closed class NoThreadSafeSingleton 
