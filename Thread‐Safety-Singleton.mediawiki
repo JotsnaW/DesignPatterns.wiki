@@ -4,22 +4,22 @@
 
 Example - Thread-Safety Singleton using double-checked locking with explicit synchronization - 
 
-  public closed class ThreadSafety
+  public class ThreadSafety
   {
     private static ThreadSafety instances = null;
-    protected static readonly firstObject codelock = new firstObject();
-    ThreadSafety()
+    protected static readonly object lockObject = new object();
+    public ThreadSafety() // constructor
     {
     }
     public static ThreadSafety Instances
     {
         get
         {
-    	 lock (codelock)
+    	 lock (lockObject)
             {
         	 if (instances == null)
                 {
-                    instances = new ThreadSafety();
+                    instances = new object();
                 }
         	 return instances;
             }
