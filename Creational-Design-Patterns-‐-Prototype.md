@@ -33,3 +33,23 @@ Next, we create the second object by calling the _**GetClone()**_ method, which 
 
 * **Deep Copy:** If your object has reference types fields, you might need to implement deep cloning to avoid shared references in your cloned objects. Deep cloning involves creating copies of the objects referenced by the fields.
 
+## Components of Prototype Design Pattern
+1. Prototype Interface or Abstract Class -
+* Declares the method(s) for cloning itself.
+* It defines the common interface that concrete prototypes must implement, ensuring that all prototypes can be cloned in a consistent manner.
+* The main role is to provide a blueprint for creating new objects by specifying the cloning contract.
+* It declares the clone method, which concrete prototypes implement to produce copies of themselves.
+
+2. Concrete Prototype - 
+* Implements the clone method declared in the prototype interface, providing the cloning logic specific to the class.
+* It defines the details of how the cloning process should be carried out for instances of that class.
+
+3. Client - 
+* Creates a new object by asking a prototype to clone itself.
+
+4. Clone Method - 
+* The Clone Method is declared in the prototype interface or abstract class. 
+* It specifies how an object should be copied or cloned.
+* Concrete prototypes implement this method to define their unique cloning behavior.
+
+
