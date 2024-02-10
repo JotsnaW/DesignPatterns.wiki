@@ -31,5 +31,5 @@ Next, we create the second object by calling the _**GetClone()**_ method, which 
 ## Shallow vs. Deep Copy:
 * **Shallow Copy:** The MemberwiseClone method in C# performs a shallow copy. It copies the values of the fields of an object to a new object. If the field is a value type, a bit-by-bit copy of the field is performed. For reference types, the reference is copied, not the object itself.
 
-* **Deep Copy: **If your object has reference types fields, you might need to implement deep cloning to avoid shared references in your cloned objects. Deep cloning involves creating copies of the objects referenced by the fields.
+* **Deep Copy:** If your object has reference types fields, you might need to implement deep cloning to avoid shared references in your cloned objects. Deep cloning involves creating copies of the objects referenced by the fields.
 
