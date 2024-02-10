@@ -22,3 +22,14 @@ Next, we create the second object by calling the _**GetClone()**_ method, which 
 * MemberwiseClone Method only copies the non-static fields of the object to the new object.
 * In copying, if a field is a value type, a bit-by-bit copy of the field is performed. If a field is a reference type, the reference is copied, but the referenced object is not.
 
+## When to Use Prototype Design Pattern in C#?
+1. The cost of creating an object is more expensive or complex than copying an existing object.
+2. A limited number of state combinations exist in an object.
+3. Reducing Database Calls: In scenarios involving heavy database operations to fetch object states, a prototype can reduce these operations by cloning pre-loaded objects.
+4. In scenarios where many similar objects are needed, it’s more efficient to clone a prototype than to create each object from scratch.
+
+## Shallow vs. Deep Copy:
+* **Shallow Copy:** The MemberwiseClone method in C# performs a shallow copy. It copies the values of the fields of an object to a new object. If the field is a value type, a bit-by-bit copy of the field is performed. For reference types, the reference is copied, not the object itself.
+
+* **Deep Copy: **If your object has reference types fields, you might need to implement deep cloning to avoid shared references in your cloned objects. Deep cloning involves creating copies of the objects referenced by the fields.
+
