@@ -11,7 +11,14 @@
 * To do so, C# provides one method called _**MemberwiseClone()**_, which will create a new complete copy of the object having a different memory.
 
 Example - 
+
 ![image](https://github.com/JotsnaW/DesignPatterns/assets/88473934/c991f6c0-abb4-46db-8f89-789ae264cdfb)
 
+As shown in the above image, within the Employee class, we created one method, i.e., _**GetClone()**_. As part of that method, we return a clone object using the _**MemberwiseClone()**_ method. Then, from the client code, we create a new instance of the Employee class and assign the properties with some values. 
+Next, we create the second object by calling the _**GetClone()**_ method, which returns a new complete copy of the emp1 object. Now, both the objects (i.e., emp1 and emp2) are independent, and if we make any changes to any object, it will not affect other objects.
 
+### Points to Remember about the MemberwiseClone Method in C#:
+* The MemberwiseClone method is part of the System.Object class and creates a shallow copy of the given object. 
+* MemberwiseClone Method only copies the non-static fields of the object to the new object.
+* In copying, if a field is a value type, a bit-by-bit copy of the field is performed. If a field is a reference type, the reference is copied, but the referenced object is not.
 
